@@ -1,7 +1,6 @@
 # vad-segmenter
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-vad-segmenter)](https://pypi.org/project/trysac-vad-segmenter/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-vad-segmenter)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u097-vad-segmenter/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u097-vad-segmenter/actions/workflows/ci.yml)
 
 Pure-Python adaptive energy-based voice activity detection that turns streamed audio samples into speech segments for live transcription.
@@ -12,10 +11,12 @@ Live transcription needs audio cut into speech segments: too short and words are
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-vad-segmenter
+pip install "git+https://github.com/Trysac/u097-vad-segmenter"
 # or
-uv add trysac-vad-segmenter
+uv add "git+https://github.com/Trysac/u097-vad-segmenter"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
